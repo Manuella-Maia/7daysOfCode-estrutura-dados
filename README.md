@@ -23,6 +23,12 @@ O projeto foi organizado para:
 - day06-hasmap: implementação de uma tabela hash para gerenciamento de jogadores e pontuação.
 - day07-arvores: uso de uma árvore binária de busca para controlar produtos em estoque.
 
+## Executar um exercício
+npm run dev -- typescript/day01-array/listaCompras.ts
+
+## Compilar o projeto
+npm run build
+
 ## Desafios e estruturas aplicadas
 
 ### Day 01 - Array

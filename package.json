@@ -1,0 +1,27 @@
+{
+  "name": "7daysofcode-estrutura-dados",
+  "version": "1.0.0",
+  "description": "Este repositório reúne soluções para os desafios do projeto 7 Days of Code da Alura, com foco em estruturas de dados implementadas em JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx",
+    "build": "tsc",
+    "start": "node"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manuella-Maia/7daysOfCode-estrutura-dados.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Manuella-Maia/7daysOfCode-estrutura-dados/issues"
+  },
+  "homepage": "https://github.com/Manuella-Maia/7daysOfCode-estrutura-dados#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
